@@ -286,11 +286,12 @@
     <div class="page-header">
       <div class="label">Legal</div>
       <h1>Privacy Policy</h1>
-      <div class="meta">Effective date: January 1, 2025 &nbsp;·&nbsp; Last updated: March 19, 2026</div>
+      
+      <div class="meta">Effective date: January 1, 2025 &nbsp;·&nbsp; Last updated: December 14, 2026</div>
       <div class="intro">
         <strong style="color:var(--text)">The short version:</strong> iKey is designed with privacy as a default. We do
-        not store, log, or share what you type. Translation requests are processed in real-time and immediately
-        discarded. We collect only the minimum data needed to operate the service.
+        not store, log, or share what you type, and we never store your photos or audio. Translation requests are processed in real-time and immediately
+        discarded. Everything iKey keeps stays on your device and is deleted when you delete the app. We collect only the minimum data needed to operate the service.
       </div>
     </div>
 
@@ -314,7 +315,7 @@
     <!-- 1 -->
     <div class="section" id="s1">
       <h2>1. Who we are</h2>
-      <p>iKey is an iOS keyboard extension developed and operated by Zülküf Demirhan ("we", "us", or "our"). iKey
+      <p>iKey is an iOS keyboard extension developed and operated by the iKey team ("we", "us", or "our"). iKey
         provides real-time translation directly within iOS apps using a custom keyboard extension.</p>
       <p>By downloading or using iKey, you agree to the collection and use of information as described in this Privacy
         Policy.</p>
@@ -337,7 +338,7 @@
         <li><strong>Subscription status:</strong> Whether you have an active premium subscription is verified via
           Apple's StoreKit framework. We do not receive your payment details.</li>
         <li><strong>Translation count:</strong> We store a daily translation count locally on your device to enforce the
-          free tier limit (2 per day). This counter resets at midnight UTC and is never transmitted to our servers.</li>
+          free tier limit (3 per day). This counter resets at midnight UTC and is never transmitted to our servers.</li>
         <li><strong>App usage data:</strong> Basic, anonymous diagnostics may be collected by Apple through the App
           Store to help us monitor crashes and performance. This is governed by Apple's Privacy Policy.</li>
       </ul>
@@ -346,6 +347,8 @@
       <ul>
         <li>We do not collect or log your keystrokes</li>
         <li>We do not store your translation history on our servers</li>
+        <li>We do not store, upload or keep your photos</li>
+        <li>We do not record, upload or keep any audio</li>
         <li>We do not collect your name, email address, or contact information unless you contact us directly</li>
         <li>We do not use advertising SDKs or tracking libraries</li>
         <li>We do not build behavioral profiles</li>
@@ -395,6 +398,13 @@
         <strong>Note:</strong> If you do not grant Full Access, the translation feature will not work. All other
         keyboard functionality (typing, layout switching) works without Full Access.
       </div>
+
+      <h3>Photos, listening and offline translation</h3>
+      <ul>
+        <li><strong>Photo translation:</strong> text in a photo is recognized on your device by Apple's built-in text recognition. The photo itself is never uploaded or stored by us. For online translation, only the recognized text is sent, exactly as described above, and then discarded.</li>
+        <li><strong>Listen:</strong> translations are read aloud by the speech voices built into iOS, on your device. iKey does not record, upload or keep any audio.</li>
+        <li><strong>Offline translation (Premium):</strong> downloaded languages translate entirely on your device using Apple's translation framework. Nothing is sent to any server.</li>
+      </ul>
     </div>
 
     <!-- 5 -->
@@ -422,9 +432,9 @@
     <div class="section" id="s6">
       <h2>6. Data storage and security</h2>
       <p>All user data (history, language preferences, settings) is stored locally on your device using iOS UserDefaults
-        within the App Group <code
-          style="font-family:monospace;font-size:13px;color:var(--indigo)">group.zulkufDemirhan.iKey</code>. This data
+        within the app's shared container. This data
         does not leave your device except for the translation text described above.</p>
+      <p>We do not keep any of your text, photos or audio on our servers, in any version of iKey. Everything iKey saves (translation history, favorites, settings) stays on your device, and it is permanently deleted when you delete the app.</p>
 
       <p>We take reasonable measures to protect data in transit:</p>
       <ul>
@@ -501,7 +511,7 @@
     </div>
 
     <div class="page-footer">
-      <span>© 2025 iKey · All rights reserved.</span>
+      <span>© 2026 iKey · All rights reserved.</span>
       <div style="display:flex;gap:20px">
         <a href="index.html">Home</a>
         <a href="terms-of-use.html">Terms of Use</a>
